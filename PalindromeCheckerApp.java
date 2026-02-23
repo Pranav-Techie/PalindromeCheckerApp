@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class UseCasePalindromeCheckerApp {
+public class UseCase1PalindromeCheckerApp {
     public  static void main(String[] args) {
 
 
